@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Eon Weaver: The Infinite Adventure",
+  "description": "An AI-powered, infinite choose-your-own-adventure game where every choice reshapes the world. Features consistent real-time image generation and a dynamic state-tracking sidebar.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
